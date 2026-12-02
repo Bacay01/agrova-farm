@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+  --color-forest: #0f4d3a;
+  --color-forest-dark: #0a3729;
+  --color-forest-light: #e7f0ec;
+  --color-harvest: #f26b1d;
+  --color-harvest-dark: #d95a10;
+  --color-harvest-light: #fdeadf;
+  --color-cream: #fbf3e4;
+  --color-cream-dark: #f3e6cf;
+  --color-ink: #1a1a1a;
+  --color-muted: #6b6b6b;
+
+  /* Fonts (loaded in layout.js) */
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+
+  /* Rounded everything */
+  --radius-card: 1.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Drifting photo wall ---------- */
+@keyframes wall-up {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(0, -50%, 0); }
+}
+@keyframes wall-down {
+  from { transform: translate3d(0, -50%, 0); }
+  to   { transform: translate3d(0, 0, 0); }
+}
+.wall-col {
+  animation: wall-up var(--wall-speed, 50s) linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+.wall-col.reverse {
+  animation-name: wall-down;
+}
+
+/* ---------- Splash shows once per browser session ---------- */
+html[data-splash="seen"] #splash {
+  display: none;
+}
+/* Hide navbar + tabs while the splash plays, fade them in after */
+.site-chrome {
+  transition: opacity 0.5s ease;
+}
+html[data-splash="playing"] .site-chrome {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Hide scrollbars on horizontal product rows */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+/* Respect users who turn off motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Delivery tracking map pins (pure CSS) ---------- */
+.track-pin {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.25);
+  font-weight: 800;
+  color: #fff;
+}
+.track-farm { background: var(--color-forest); font-size: 14px; }
+.track-home { background: var(--color-harvest); }
+.track-rider {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.track-rider::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: rgb(242 107 29 / 0.3);
+  animation: rider-pulse 1.6s ease-out infinite;
+}
+.track-rider span {
+  position: absolute;
+  inset: 10px;
+  border-radius: 9999px;
+  background: var(--color-harvest);
+  border: 3px solid #fff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.3);
+}
+@keyframes rider-pulse {
+  from { transform: scale(0.5); opacity: 1; }
+  to   { transform: scale(1.4); opacity: 0; }
+}

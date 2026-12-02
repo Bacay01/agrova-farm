@@ -1,0 +1,29 @@
+Agrova — photo credits (all from Pexels, free for commercial use, credit optional)
+Page for any photo: https://www.pexels.com/photo/<ID>/
+
+wall/01 27950867 Kayode Adedeji | wall/02 16584374 Oladele Olaniyi | wall/03 38623335 Edris Ibraheem
+wall/04 18854833 Umar Andrabi | wall/05 37738788 Fawaz Onakoya | wall/06 35725643 Barnabas Sani
+wall/07 11750605 Yuen Tou Zan | wall/08 15428991 Engin Akyurt | wall/09 32243187 (Pexels)
+wall/10 37092465 (Pexels) | wall/11 34143558 Kings Studio | wall/12 2042563 Engin Akyurt
+wall/13 39049842 (Pexels) | wall/14 29006128 Edris Ibraheem | wall/15 20407614 Aisha Hamasani
+categories: poultry 35725643 | cattle 26706139 | goats 13343533 Stephen Audu | fish 17953596 Metmiku Yohanes Mena
+            eggs 15428991 | crops 29487810 | processed 10886018
+banners:    eggs 11750605 | livestock 18854833 | partner 13116381 Robert Simukonda
+pages:      visit 1084543 | invest 28738440 SINAL Multimedia
+products:   live-broiler 37738788 | old-layer 5194459 | live-turkey 34623942 | chicken-wings 13376576
+            live-cow 27950867 | fresh-beef 27743370 | live-goat 13343533 | live-ram 18854833
+            goat-meat 37761815 | live-catfish 19040471 | fresh-tilapia 17953596 | smoked-catfish 37092465
+            crate-eggs 11750605 | jumbo-eggs 24206872 | half-crate 24532278 | yam-tuber 34143558
+            plantain-bunch 37287980 | tomatoes 32421442 | peppers 27567599 | fresh-maize 40335738
+            dressed-chicken 10842246 | palm-oil 31448423
+
+From Wikimedia Commons (CC BY-SA 4.0: credit required; cropped to square):
+products/ponmo  "A picture of a neatly washed roasted cow skin (ponmo)" by Bukky658
+                https://commons.wikimedia.org/wiki/File:A_picture_of_a_neatly_washed_roasted_cow_skin_(ponmo).jpg
+products/garri  "Yellow Garri" by Betterfoto
+                https://commons.wikimedia.org/wiki/File:Yellow_Garri.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+pages/ (Pexels): tour-family 37748137 Speak Media Uganda | tour-school 35305047 Speak Media Uganda | tour-buyer 33119601 Aminu Fahd
+                 project-poultry 17765441 Mark Stebnicki | project-fish 5786581 Tom Fisk | project-cold 7163991 Mark Stebnicki
+                 about 39839431 kings photography | story 11350430 Safari Consoler
